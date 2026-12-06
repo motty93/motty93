@@ -1,11 +1,19 @@
 <h1 align="center">motty93</h1>
 
 <p align="center">
-  Backend engineer — Go × Google Cloud, and a lot of personal projects.<br>
-  バックエンド設計と個人開発が中心です。作って出して運用するところまでやります。
+  <strong>Go / Cloud Run でデータ基盤と AI エージェント基盤を作る人</strong><br>
+  <strong>Premiere Pro プラグイン <a href="https://vox-lab.net">VoxLab</a> 開発者</strong>
 </p>
 
 <p align="center">
+  バックエンドは Go、インフラは Google Cloud。データの取り込みから配信までと、<br>
+  そこに AI エージェントをつなぐ部分を設計して運用しています。<br>
+  個人では動画編集者向けのプラグインを作って売っています。<br>
+  <sub>Backend engineer in Japan. Go + Google Cloud for data and AI agent platforms. Also shipping a commercial Premiere Pro plugin.</sub>
+</p>
+
+<p align="center">
+  <a href="https://vox-lab.net">VoxLab</a> ·
   <a href="https://zenn.dev/motty93">Zenn</a> ·
   <a href="https://memo.motty93.com">知識の庭</a> ·
   <a href="https://smot93516.hatenablog.jp/">Blog</a> ·
@@ -14,67 +22,40 @@
 
 ---
 
-## About / 自己紹介
+## What I do
 
-- 🐹 **Go × Google Cloud** が主戦場。Cloud Run / Cloud Run Jobs / Secret Manager を使ったバックエンド設計と運用
-- 💎 **Ruby on Rails**（Hotwire / Turbo / Stimulus）と **TypeScript**（Next.js / Remix / NestJS）も書きます
-- ⚡ フロントは **htmx + Alpine.js + Go templates + Tailwind CSS** の組み合わせがお気に入り
-- 🏋️ オフラインは筋トレとギターとモンハン。README は Vim と tmux から書いています
+**1. データ基盤と AI エージェント基盤の構築・運用**
 
-## Tech Stack / 技術スタック
+データの取り込み、変換、集計までのパイプラインと、その上に載せる AI エージェントの基盤を Go で書いて Cloud Run / Cloud Run Jobs に載せています。エージェントが社内のデータやツールを参照できるように、MCP サーバーも自作して運用中です。
 
-**Languages**
+**2. [VoxLab](https://vox-lab.net) — Premiere Pro プラグインの開発と販売**
+
+動画編集者向けの Premiere Pro プラグインを個人で開発し、有償で販売しています。企画から実装、決済、サポートまで一人でやっています（コードは非公開）。
+
+**3. [HuntersHub](https://huntershub.net) — 個人開発を本番運用まで**
+
+モンハン（MHP / MHP2 / MHP2G / MHP3）のパーティ募集サービス。Go + htmx で作って本番運用しています。コードは [`mhp-rooms`](https://github.com/motty93/mhp-rooms)、作った経緯は[開発記](https://zenn.dev/motty93/articles/release_huntershub)に書きました。
+
+**4. AI × 開発体験**
+
+[`ai-commits-message`](https://github.com/motty93/ai-commits-message) — `git diff` からコミットメッセージを生成する CLI。日々の開発で手が止まるところを小さい道具で埋めています。
+
+## Tech Stack
 
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Ruby](https://img.shields.io/badge/Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
-
-**Backend**
-
-![Chi](https://img.shields.io/badge/Chi-00ADD8?style=flat-square&logo=go&logoColor=white)
-![GORM](https://img.shields.io/badge/GORM-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Rails](https://img.shields.io/badge/Rails-D30001?style=flat-square&logo=rubyonrails&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Frontend**
-
-![htmx](https://img.shields.io/badge/htmx-3366CC?style=flat-square&logo=htmx&logoColor=white)
-![Alpine.js](https://img.shields.io/badge/Alpine.js-8BC0D0?style=flat-square&logo=alpinedotjs&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Remix](https://img.shields.io/badge/Remix-000000?style=flat-square&logo=remix&logoColor=white)
-
-**Cloud & Tools**
-
 ![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Cloud Run](https://img.shields.io/badge/Cloud%20Run-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Vim](https://img.shields.io/badge/Vim-019733?style=flat-square&logo=vim&logoColor=white)
-![tmux](https://img.shields.io/badge/tmux-1BB91F?style=flat-square&logo=tmux&logoColor=white)
 
-## Projects / 主なプロジェクト
+<sub>**Also**: BigQuery / Pub/Sub / Terraform / htmx + Alpine.js + Tailwind / Next.js / Ruby on Rails / NestJS。手は動くが主戦場ではないもの。</sub>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| **[HuntersHub](https://huntershub.net)** ([`mhp-rooms`](https://github.com/motty93/mhp-rooms)) | モンハン（MHP / MHP2 / MHP2G / MHP3）のパーティ募集サービス。本番運用中 — [開発記](https://zenn.dev/motty93/articles/release_huntershub) | Go, Chi, GORM, Turso, htmx, Alpine.js, Tailwind, Cloud Run |
-| [`ai-commits-message`](https://github.com/motty93/ai-commits-message) | `git diff` から AI がコミットメッセージを生成する CLI | Go, OpenAI API |
-| [`emojjy`](https://github.com/motty93/emojjy) | Zenn 記事に添える絵文字を CLI で検索するツール | Go, api-ninjas |
-| [`docker.rails-postgres-template`](https://github.com/motty93/docker.rails-postgres-template) | Rails + PostgreSQL の Docker 開発テンプレート | Ruby, Rails, Docker |
-| [`dotfiles`](https://github.com/motty93/dotfiles) | Vim / tmux / bash / Claude Code 設定の一元管理 | Shell |
-
-## Writing / 書いているところ
+## Writing
 
 - 📝 **[Zenn](https://zenn.dev/motty93)** — 技術記事。個人開発の話とハマりどころの記録
 - 🌿 **[もてぃの知識の庭](https://memo.motty93.com)** — Obsidian + Zettelkasten で育てているナレッジベース
 - 🍔 **[Rubyと筋肉とギターとわたし](https://smot93516.hatenablog.jp/)** — 古めの記事はこちら
-
-## GitHub Stats / 統計
-
-<p>
-  <img height="150" alt="motty93's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=motty93&show_icons=true&hide_border=true&bg_color=00000000&title_color=00ADD8&icon_color=00ADD8&text_color=8b949e">
-  <img height="150" alt="motty93's most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=motty93&layout=compact&hide_border=true&bg_color=00000000&title_color=00ADD8&text_color=8b949e&langs_count=8&size_weight=0.5&count_weight=0.5">
-</p>
 
 ## LAPRAS
 
